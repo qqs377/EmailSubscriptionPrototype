@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Caraway Mail — Subscription Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">C</span>
+      <span class="brand-word">Caraway<em>Mail</em></span>
+    </div>
+    <div class="topbar-mid">
+      <input type="text" id="globalSearch" class="global-search" placeholder="Search all mail…" />
+    </div>
+    <div class="topbar-actions">
+      <button class="btn btn-ghost" data-action="undo" title="Revert the last change you made">↺ Undo last action</button>
+      <button class="btn btn-ghost btn-danger-text" data-action="reset" title="Wipe demo changes and start fresh">⟲ Start over</button>
+      <div class="account">
+        <span class="avatar">C</span>
+        <span class="account-name">Caraway</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav class="sidebar">
+      <button class="compose-btn" data-action="compose">+ Compose</button>
+      <ul class="folder-list">
+        <li data-action="switch-folder" data-folder="inbox" class="folder-item"><span class="ficon">▣</span> Inbox <span class="count" id="count-inbox"></span></li>
+        <li data-action="switch-folder" data-folder="starred" class="folder-item"><span class="ficon">☆</span> Starred</li>
+        <li data-action="switch-folder" data-folder="sent" class="folder-item"><span class="ficon">➤</span> Sent</li>
+        <li data-action="switch-folder" data-folder="drafts" class="folder-item"><span class="ficon">✎</span> Drafts</li>
+        <li data-action="switch-folder" data-folder="spam" class="folder-item"><span class="ficon">⚑</span> Spam</li>
+        <li data-action="switch-folder" data-folder="trash" class="folder-item"><span class="ficon">⌫</span> Trash</li>
+      </ul>
+      <div class="sidebar-divider"></div>
+      <ul class="folder-list">
+        <li data-action="switch-folder" data-folder="subscriptions" class="folder-item folder-subs"><span class="ficon">◧</span> Subscriptions <span class="count" id="count-subs"></span></li>
+      </ul>
+      <div class="sidebar-foot">
+        <p>Prototype demo · nothing sends for real</p>
+      </div>
+    </nav>
+
+    <main class="content" id="content">
+      <!-- rendered by script.js -->
+    </main>
+  </div>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
