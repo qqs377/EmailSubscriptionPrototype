@@ -80,9 +80,9 @@
      1. Content library — fillers used to generate believable demo email
   ---------------------------------------------------------------------- */
 
-  var NAMES = ['Priya Shah', 'David Chen', 'Marcus Ibe', 'Lena Ostrowski', 'John Hawes', 'Tom Baird', 'Aisha Karim', 'Noah Petrov'];
+  var NAMES = ['Kaveh', 'Alhaitham', 'Chen Zhu', 'Xiao', 'John Hawes', 'Clorinde', 'Kaedehara Kazuha', 'Georg Hegel'];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July'];
-  var GAMES = ['Hollow Keep', 'Starfall Tactics', 'Riftbound', 'Voxel Farm', 'Nightshift City', 'Cobalt Drift'];
+  var GAMES = ['Genshin Impact', 'Honkai: Star Rail', 'Zenless Zone Zero', 'Moonlight Blade', 'NieR: Automata', 'Terraria'];
   var LS_PRODUCTS = ['TrueSeq DNA Library Kit', 'Vanquish Neo UHPLC System', 'Countess 3 Cell Counter', 'SureBeads Protein A Magnetic Beads'];
   var AMZ_ITEMS = ['a stainless steel water bottle', 'wireless earbuds', 'a standing desk mat', 'a 4-pack of AA batteries', 'a cast iron skillet'];
   var REPOS = ['caraway/mail-core', 'caraway/design-tokens', 'oss/react-table', 'oss/flow-charts'];
@@ -396,11 +396,11 @@
   function buildGenericEmails() {
     var out = [];
     var personal = [
-      { from: 'Priya Shah', subject: 'Re: Q3 planning doc', preview: 'Left a couple comments, mostly around timeline.', body: 'Hey — left a couple comments on the doc, mostly around the timeline for phase two. Can we sync tomorrow?', age: 0 },
-      { from: 'David Chen', subject: 'Dinner this weekend?', preview: 'We were thinking Saturday around 7, let us know!', age: 1 },
+      { from: 'Kaveh', subject: 'Re: Q3 planning doc', preview: 'Left a couple comments, mostly around timeline.', body: 'Hey — left a couple comments on the doc, mostly around the timeline for phase two. Can we sync tomorrow?', age: 0 },
+      { from: 'Chen Zhu', subject: 'Dinner this weekend?', preview: 'We were thinking Saturday around 7, let us know!', age: 1 },
       { from: 'Caraway Mail Team', subject: 'Welcome to Caraway Mail', preview: 'A few tips to get the most out of your inbox.', body: 'Welcome! Here are a few tips to get the most out of your inbox, including how subscription grouping works.', age: 3 },
       { from: 'John Hawes', subject: 'Paris 1874: The Impressionist Moment', preview: 'We saw this exhibit yesterday at the National Gallery, produced as a joint effort with the Musee d Orsay in Paris.Nice exploration not just of art history, but also, and very importantly to our current concerns, of its relations to social and political history. In a period of rapid change and strife, as, of course, we are now experiencing.', age: 5 },
-      { from: 'Marcus Ibe', subject: 'Contract — signature needed', preview: 'One more signature needed before we can proceed.', age: 8 }
+      { from: 'Alhaitham', subject: 'Contract — signature needed', preview: 'One more signature needed before we can proceed.', age: 8 }
     ];
     personal.forEach(function (p) {
       out.push({
@@ -414,9 +414,9 @@
     });
 
     var sent = [
-      { to: 'Priya Shah', subject: 'Re: Q3 planning doc', preview: 'Sounds good, will update the timeline today.', age: 0 },
+      { to: 'Kaveh', subject: 'Re: Q3 planning doc', preview: 'Sounds good, will update the timeline today.', age: 0 },
       { to: 'Landlord', subject: 'Lease renewal question', preview: 'Quick question about the renewal terms.', age: 4 },
-      { to: 'David Chen', subject: 'Re: Dinner this weekend?', preview: 'Saturday works, see you at 7!', age: 1 }
+      { to: 'Chen Zhu', subject: 'Re: Dinner this weekend?', preview: 'Saturday works, see you at 7!', age: 1 }
     ];
     sent.forEach(function (p) {
       out.push({
