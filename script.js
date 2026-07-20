@@ -80,7 +80,7 @@
      1. Content library — fillers used to generate believable demo email
   ---------------------------------------------------------------------- */
 
-  var NAMES = ['Priya Shah', 'David Chen', 'Marcus Ibe', 'Lena Ostrowski', 'Sofia Reyes', 'Tom Baird', 'Aisha Karim', 'Noah Petrov'];
+  var NAMES = ['Priya Shah', 'David Chen', 'Marcus Ibe', 'Lena Ostrowski', 'John Hawes', 'Tom Baird', 'Aisha Karim', 'Noah Petrov'];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July'];
   var GAMES = ['Hollow Keep', 'Starfall Tactics', 'Riftbound', 'Voxel Farm', 'Nightshift City', 'Cobalt Drift'];
   var LS_PRODUCTS = ['TrueSeq DNA Library Kit', 'Vanquish Neo UHPLC System', 'Countess 3 Cell Counter', 'SureBeads Protein A Magnetic Beads'];
@@ -399,7 +399,7 @@
       { from: 'Priya Shah', subject: 'Re: Q3 planning doc', preview: 'Left a couple comments, mostly around timeline.', body: 'Hey — left a couple comments on the doc, mostly around the timeline for phase two. Can we sync tomorrow?', age: 0 },
       { from: 'David Chen', subject: 'Dinner this weekend?', preview: 'We were thinking Saturday around 7, let us know!', age: 1 },
       { from: 'Caraway Mail Team', subject: 'Welcome to Caraway Mail', preview: 'A few tips to get the most out of your inbox.', body: 'Welcome! Here are a few tips to get the most out of your inbox, including how subscription grouping works.', age: 3 },
-      { from: 'Sofia Reyes', subject: 'Photos from the trip', preview: 'Finally got around to uploading these, enjoy!', age: 5 },
+      { from: 'John Hawes', subject: 'Paris 1874: The Impressionist Moment', preview: 'We saw this exhibit yesterday at the National Gallery, produced as a joint effort with the Musee d Orsay in Paris.Nice exploration not just of art history, but also, and very importantly to our current concerns, of its relations to social and political history. In a period of rapid change and strife, as, of course, we are now experiencing.', age: 5 },
       { from: 'Marcus Ibe', subject: 'Contract — signature needed', preview: 'One more signature needed before we can proceed.', age: 8 }
     ];
     personal.forEach(function (p) {
